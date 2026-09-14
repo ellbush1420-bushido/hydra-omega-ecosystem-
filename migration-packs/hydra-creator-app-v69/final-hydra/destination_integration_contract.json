@@ -1,5 +1,5 @@
 {
-  "contract_version": "1.0.0",
+  "contract_version": "1.1.0",
   "destination_repository": "m4552fz28w-stack/final-hydra",
   "destination_branch_strategy": "feature/final-hydra-asset-merge then PR to default",
   "approved_by_user": true,
@@ -8,7 +8,9 @@
     "gated",
     "internal",
     "ephemeral",
-    "archive"
+    "archive",
+    "black-vault",
+    "proprietary"
   ],
   "accepted_asset_types": [
     "codex_doc",
@@ -37,5 +39,8 @@
     "import_batch_id"
   ],
   "deterministic_precedence": "canonical > approved > draft, then lexical source_path",
+  "logical_identity": "source_repo|parent_dir|asset_type|slug|variant",
+  "binary_then_logical": true,
+  "generated_outputs_excluded_from_inventory": true,
   "created_at": "1970-01-01T00:00:00.000Z"
 }
