@@ -2,7 +2,7 @@
   "generated_for": "final-hydra merge program",
   "destination_repository": "m4552fz28w-stack/final-hydra",
   "approved_by_owner": true,
-  "approval_note": "All are approved for final hydra.",
+  "approval_note": "All listed roots are approved for Final Hydra ingestion. Privacy tier is preserved; destination approval is not public visibility.",
   "source_repositories": [
     { "name": "hydra-omega-ecosystem mono-root", "path": "/", "approved": true },
     { "name": "launch-assets", "path": "/launch-assets", "approved": true },
@@ -18,8 +18,14 @@
     { "name": "aurelian-os", "path": "/aurelian-os", "approved": true },
     { "name": "omega_hydra_living_world", "path": "/omega_hydra_living_world", "approved": true },
     { "name": "intelligence", "path": "/intelligence", "approved": true },
-    { "name": "Shadow Monastery", "path": "/Shadow Monastery", "approved": true }
+    { "name": "Shadow Monastery", "path": "/Shadow Monastery", "approved": true },
+    { "name": "api", "path": "/api", "approved": true },
+    { "name": "omega-hydra-base44", "path": "/omega-hydra-base44", "approved": true },
+    { "name": "automation", "path": "/automation", "approved": true },
+    { "name": "dashboard", "path": "/dashboard", "approved": true },
+    { "name": "web", "path": "/web", "approved": true },
+    { "name": "root README", "path": "/README.md", "approved": true }
   ],
-  "allowed_privacy_tiers": ["public", "gated", "internal", "ephemeral", "archive"],
+  "allowed_privacy_tiers": ["public", "gated", "internal", "ephemeral", "archive", "black-vault", "proprietary"],
   "export_mode": "full"
 }
