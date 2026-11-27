@@ -36,6 +36,15 @@ export default function HydraDashboard() {
             {char} - ${performance[char].revenue}
           </div>
         ))}
+
+      <h2>Velvet Python Outfit Profiles (CSS Ingest)</h2>
+      <p>Module: mod_vp_outfit_profiles_v1 — dual-layer cosmetic system active.</p>
+      <ul>
+        <li>Arashanty Peony Web (public + vault)</li>
+        <li>Web Sister Lattice Coil (public)</li>
+        <li>Scarlet Nun Iron Peony (public)</li>
+      </ul>
+      <p>Controls: palette, pieces, body, motion, expression, locomotion, profile save. Clearance gated.</p>
     </div>
   )
 }
