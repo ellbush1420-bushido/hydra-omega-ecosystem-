@@ -1,0 +1,36 @@
+{
+  "module_id": "mod_vp_outfit_profiles_v1",
+  "title": "Velvet Python Outfit Profiles",
+  "category": "character_systems",
+  "required_clearance": "public",
+  "is_active": true,
+  "component_path": "modules/vp_outfit_profiles",
+  "schema_ref": "vp_character_appearance_v1",
+  "profiles": [
+    {
+      "id": "arashanty_peony_web_v1",
+      "name": "Arashanty Peony Web",
+      "public_image": "10c1f65c-639b-4b65-9f20-7efde783e338",
+      "vault_image": "7b96d78a-81b5-4233-aebb-563a9b9493f2",
+      "public_prompt": "Cinematic dark fantasy, Arashanty the Spider Goddess, tall elegant Black woman, short black hair, silk-web lattice jacket and high-collar peony skirt deep black and wet crimson, athletic, soft definition, command expression, feminine idle, platform-safe",
+      "vault_prompt": "Arashanty Spider Goddess, large heavy breasts, thick thighs and glutes, wet glossy crimson glow, seductive, heavy physics, owner-only",
+      "clearance_pair": true
+    },
+    {
+      "id": "web_sister_lattice_coil_v1",
+      "name": "Web Sister Lattice Coil",
+      "public_image": "02a7b3e5-2fb8-4079-819c-a7ad30bbd088",
+      "public_prompt": "Web Sister, silver-black web harness over bodysuit, slender athletic, cool silver trim, rest expression, platform-safe",
+      "clearance_pair": true
+    },
+    {
+      "id": "scarlet_nun_iron_peony_v1",
+      "name": "Scarlet Nun Iron Peony",
+      "public_image": "42c7c03b-c27e-4385-8d17-079d8e550f90",
+      "public_prompt": "Scarlet Nun, iron-cross peony jacket deep crimson gold, athletic, veil gloves, command expression, platform-safe",
+      "clearance_pair": true
+    }
+  ],
+  "controls": ["palette", "pieces", "body", "motion", "expression", "locomotion", "profile_save"],
+  "doctrine": "cosmetic_only, dual_layer, clearance_gated"
+}
